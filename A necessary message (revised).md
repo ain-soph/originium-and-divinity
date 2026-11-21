@@ -23,7 +23,7 @@ Like the dust on the ground  如地上尘土
 
 > Nothing grows here; no life to be found  寸草不生；万物寂灭
 
-<span style="color: red;">The living wither; all flowers drown</span> 生灵衰萎；万花溺亡
+<span style="color: red;">The living wither; the flowers are drowned </span> 生灵衰萎；花朵溺亡
 
 > But one blade of grass  但一刃草叶
 
@@ -31,11 +31,11 @@ But one <span style="color: red;">poor sparrow bird</span>  但一只可怜的�
 
 > Rises up from the earth  破土而出
 
-<span style="color: red;">Escapes</span> from <span style="color: red;">her cage</span>  从她的笼中逃离
+<span style="color: red;">Now escapes</span> from <span style="color: red;">her cage</span>  从她的笼中逃离
 
 > Soon more will join her  不久更多新芽会加入她
 
-<span style="color: red;">Who would follow</span> her  谁愿意跟随她
+<span style="color: red;">Who else</span> will <span style="color: red;">join</span> her  谁愿意跟随她
 
 > So she carries the burden  于是她背负重担
 
@@ -47,23 +47,27 @@ But one <span style="color: red;">poor sparrow bird</span>  但一只可怜的�
 
 > So they can all touch the sky  因此让其他人全都能触及天空
 
-<span style="color: red;">Yet she revolts against</span> the sky  她却反叛天空
+<span style="color: red;">Yet she revolts 'gainst</span> the sky  她却反叛天空
 
 > Waging war on all evil...  向所有邪恶宣战...
 
-Waging war on <span style="color: red;">so-called</span> evil...  向所谓邪恶宣战...
+Waging war on <span style="color: red;">her</span> evil...  向她眼中的邪恶宣战...
 
 > To put an end to the fight  为休止纷争
 
-To <span style="color: red;">restart</span> an <span style="color: red;">endless</span> fight  重启无休止的纷争
+To <span style="color: red;">start</span> an <span style="color: red;">endless</span> fight  开启无休止的纷争
 
 ------------
 
 ## Chorus 1
 
-Kings and queens beat the drums  国王与女王擂响战鼓
+> Kings and queens beat the drums  国王与女王擂响战鼓
 
-With worlds to rule and kingdoms won  为了争夺世界统治，王国胜利
+<span style="color: red;">Nascent queen beats</span> the drums  新生的女王擂响战鼓 
+
+> With worlds to rule and kingdoms won  伴随统治的世界和赢得的王国
+
+<span style="color: red;">For</span> worlds to rule and kingdoms won  为了统治的世界和赢得的王国
 
 > The battles rage; yet peace will come  战火点燃；然而和平将会到来
 
@@ -71,7 +75,27 @@ The battles rage; yet peace <span style="color: red;">never comes</span>  战火
 
 > For she will sing Tomorrow's Song  因为她将唱响《明日之歌》
 
-<span style="color: red;">Who</span> will sing Tomorrow's Song  谁能唱响《明日之歌》
+<span style="color: red;">But who</span> will sing Tomorrow's Song  但是谁能唱响《明日之歌》
+
+------------
+
+## Chorus 2
+
+> The earth will move, the rivers will run  大地运动，河流奔腾
+
+The <span style="color: red;">sea won't fill</span>, the <span style="color: red;">wind circles on</span>  海填不满，风旋不停
+
+> Dynasties fall under the setting sun  王朝在落日下倾覆
+
+<span style="color: red;">Up comes the sun on another dawn</span>  日头升起，又是黎明 
+
+> But just hold fast, for peace will come  但请坚守，因为和平将会到来
+
+<span style="color: red;">But just don't ask, why peace won't come</span>  但不要问，为何和平不会到来
+
+> For she will sing Tomorrow's Song  因为她将唱响《明日之歌》
+
+<span style="color: red;">For who will sing Tomorrow's Song</span>  只是谁能唱响《明日之歌》
 
 -----------
 
@@ -126,7 +150,7 @@ For the <span style="color: red;">chosen Maid and</span> her <span style="color:
 
 ------------
 
-## Chorus 2
+## Chorus 3
 
 > Kings and queens beat the drums  国王与女王擂响战鼓
 
@@ -144,7 +168,7 @@ For she will sing Tomorrow's Song  因为她将唱响《明日之歌》
 
 ------------
 
-## Chorus 3
+## Chorus 4
 
 The earth will move, the rivers will run  大地运动，河流奔腾
 
@@ -160,7 +184,7 @@ For <span style="color: red;">we</span> will sing Tomorrow's Song  因为我们�
 
 --------------------------
 
-## Chorus 4 (Newly Added)
+## Chorus 5 (Newly Added)
 
 <span style="color: red;">The grass still withers, the flowers fade brown</span>  草仍枯干，花仍凋黄
 
